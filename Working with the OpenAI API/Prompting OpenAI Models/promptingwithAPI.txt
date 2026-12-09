@@ -17,3 +17,10 @@ print(response.choices[0].message.content)
 
 ## the tempreature affecting the randomness 
 # max max_completion_tokens == setting up the length of the different responses
+
+SHot prompting 
+adding examples to guide the model response 
+with 0shot , one shot = one exmple, and few shots == few examples
+
+adding different examples , for exemple assigning the different values , to sentiment analysis , in order to make better 
+perofrmance of those models, can make the output far better 
