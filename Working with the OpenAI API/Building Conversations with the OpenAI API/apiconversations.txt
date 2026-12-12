@@ -1,0 +1,2 @@
+system role : controls assistant's behaviour
+user innstruct the assistant
